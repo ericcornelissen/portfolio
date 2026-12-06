@@ -13,8 +13,6 @@ To be able to contribute you need the following:
 - (Recommended) A code editor with EditorConfig support;
 - (Recommended) [asdf] or [rtx];
 - (Optional) [actionlint];
-- (Optional) [ShellCheck];
-- (Optional) [shfmt];
 - (Optional) [yamllint];
 
 ## Development
@@ -27,6 +25,4 @@ state - if not, a tool will tell you what is wrong.
 [asdf]: https://asdf-vm.com/
 [rtx]: https://github.com/jdxcode/rtx
 [actionlint]: https://github.com/rhysd/actionlint
-[shellcheck]: https://www.shellcheck.net/
-[shfmt]: https://github.com/mvdan/sh
 [yamllint]: https://github.com/adrienverge/yamllint

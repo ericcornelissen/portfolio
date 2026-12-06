@@ -15,7 +15,6 @@
 !.npmrc
 !.nsprc
 !.nvmrc
-!.shellcheckrc
 !.tool-versions
 !.yamllint.yaml
 !LICENSE
