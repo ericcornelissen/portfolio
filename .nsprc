@@ -4,12 +4,22 @@
     "expiry": "2027-01-01",
     "notes": "Pending https://github.com/micromark/micromark-extension-math/pull/14"
   },
-  "GHSA-3g3m-2fjr-6pw4": {
+  "GHSA-g3hv-75wg-m249": {
     "active": true,
     "expiry": "2027-01-01",
-    "notes": "Backported to 13.0.7 (https://github.com/isaacs/node-glob/issues/664)"
+    "notes": "Low to no impact, updates needs to propagate across the ecosystem"
   },
-  "GHSA-g3hv-75wg-m249": {
+  "GHSA-qxr8-q827-836c": {
+    "active": true,
+    "expiry": "2027-01-01",
+    "notes": "Low to no impact, updates needs to propagate across the ecosystem"
+  },
+  "GHSA-c6wh-w8c3-cv3g": {
+    "active": true,
+    "expiry": "2027-01-01",
+    "notes": "Low to no impact, updates needs to propagate across the ecosystem"
+  },
+  "GHSA-c859-jr93-m5j4": {
     "active": true,
     "expiry": "2027-01-01",
     "notes": "Low to no impact, updates needs to propagate across the ecosystem"
