@@ -109,11 +109,6 @@
     "expiry": "2027-01-01",
     "notes": "Low to no impact, updates needs to propagate across the ecosystem"
   },
-  "GHSA-ph3c-p786-j4rp": {
-    "active": true,
-    "expiry": "2027-01-01",
-    "notes": "Low to no impact, updates needs to propagate across the ecosystem"
-  },
   "GHSA-xm6h-2993-3ch9": {
     "active": true,
     "expiry": "2027-01-01",
