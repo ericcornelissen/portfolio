@@ -20,6 +20,9 @@
     "pug": "3.0.4"
   },
   "overrides": {
+    "licensee": {
+      "tar": "^8.0.0"
+    },
     "http-server": {
       "html-encoding-sniffer": "5.0.0"
     }
