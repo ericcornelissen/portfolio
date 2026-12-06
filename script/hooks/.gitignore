@@ -1,8 +1,0 @@
-# Ignore file for git (https://git-scm.com/docs/gitignore)
-
-/*
-
-!.gitignore
-!common.sh
-!pre-commit
-!pre-push

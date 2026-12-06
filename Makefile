@@ -1,11 +1,7 @@
-SH_FILES:=script/hooks/common.sh script/hooks/pre-commit script/hooks/pre-push
-
 MAYBE:=node script/maybe-run.js
 PRETTIER:=npx prettier \
 	**/*.{css,js,json,pug,yaml} \
 	--plugin @prettier/plugin-pug
-
-SHELLCHECK_OPTS:='--enable=avoid-nullary-conditions --enable=deprecate-which --enable=quote-safe-variables --enable=require-variable-braces'
 
 # --- COMMANDS --------------------------------------------------------------- #
 
@@ -21,12 +17,11 @@ audit: node_modules/ ## Check for security warnings in third-party dependencies
 build: _site/ ## Build of the website
 
 .PHONY: check
-check: check-ci check-csp check-formatting check-licenses check-md check-sh check-yaml ## Run check-*
+check: check-ci check-csp check-formatting check-licenses check-md check-yaml ## Run check-*
 
 .PHONY: check-ci
 check-ci: node_modules/ ## Check GitHub Actions workflows
-	@SHELLCHECK_OPTS=$(SHELLCHECK_OPTS) \
-		$(MAYBE) actionlint
+	@$(MAYBE) actionlint
 
 .PHONY: check-csp
 check-csp: node_modules/ ## Check the Content Security Policy (csp)
@@ -36,7 +31,6 @@ check-csp: node_modules/ ## Check the Content Security Policy (csp)
 .PHONY: check-formatting
 check-formatting: node_modules/ ## Check the source code formatting
 	@$(PRETTIER) --check
-	@$(MAYBE) shfmt --diff $(SH_FILES)
 
 .PHONY: check-licenses
 check-licenses: node_modules/ ## Check the third-party dependency licenses
@@ -50,12 +44,6 @@ check-md: node_modules/ ## Check MarkDown files
 		--ignore-path .gitignore \
 		.
 
-.PHONY: check-sh
-check-sh: node_modules/ ## Check Shell scripts
-	@SHELLCHECK_OPTS=$(SHELLCHECK_OPTS) \
-		$(MAYBE) shellcheck \
-		$(SH_FILES)
-
 .PHONY: check-yaml
 check-yaml: node_modules/ ## Check YAML files
 	@$(MAYBE) yamllint \
@@ -68,13 +56,11 @@ clean: ## Clean the repository
 		_site/ \
 		node_modules/ \
 		data/*.json \
-		script/hooks/_/ \
 		www/*.html
 
 .PHONY: format
 format: node_modules/ ## Format the source code
 	@$(PRETTIER) --write
-	@$(MAYBE) shfmt --simplify --write $(SH_FILES)
 
 .PHONY: help
 help: ## Show this help message
