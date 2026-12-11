@@ -25,7 +25,7 @@ jobs:
           client-id: ${{ secrets.AUTOMATION_ID }}
           private-key: ${{ secrets.AUTOMATION_PRIVATE_KEY }}
       - name: Update tooling
-        uses: ericcornelissen/tool-versions-update-action/pr@81ac98a712e6c292c2c623d092a61bbd7011575f # v2.2.3
+        uses: ericcornelissen/tool-versions-update-action/pr@2600692a3bc372e100a4b29ffd9f9194a737f6d0 # v2.2.5
         with:
           labels: dependencies
           max: 1
