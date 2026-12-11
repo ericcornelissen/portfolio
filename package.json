@@ -11,7 +11,7 @@
     "csp_evaluator": "1.1.8",
     "depreman": "0.4.0",
     "http-server": "14.1.1",
-    "is-ci": "3.0.1",
+    "is-ci": "4.1.0",
     "js-yaml": "5.5.1",
     "licensee": "12.0.2",
     "markdown-it": "15.0.3",
