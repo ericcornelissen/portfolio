@@ -1,27 +1,17 @@
 {
   "GHSA-238p-pmpm-9mq7": {
     "active": true,
-    "expiry": "2027-01-01",
+    "expiry": "2027-06-01",
     "notes": "Pending https://github.com/micromark/micromark-extension-math/pull/14"
   },
   "GHSA-g3hv-75wg-m249": {
     "active": true,
-    "expiry": "2027-01-01",
-    "notes": "Low to no impact, updates needs to propagate across the ecosystem"
-  },
-  "GHSA-qxr8-q827-836c": {
-    "active": true,
-    "expiry": "2027-01-01",
-    "notes": "Low to no impact, updates needs to propagate across the ecosystem"
-  },
-  "GHSA-c6wh-w8c3-cv3g": {
-    "active": true,
-    "expiry": "2027-01-01",
-    "notes": "Low to no impact, updates needs to propagate across the ecosystem"
+    "expiry": "2027-06-01",
+    "notes": "Tracked in https://github.com/jslicense/licensee.js/pull/112"
   },
   "GHSA-c859-jr93-m5j4": {
     "active": true,
-    "expiry": "2027-01-01",
-    "notes": "Low to no impact, updates needs to propagate across the ecosystem"
+    "expiry": "2027-06-01",
+    "notes": "Tracked in https://github.com/jslicense/licensee.js/pull/112"
   }
 }
