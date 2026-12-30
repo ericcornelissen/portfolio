@@ -13,7 +13,7 @@
     "http-server": "14.1.1",
     "is-ci": "4.1.0",
     "js-yaml": "5.5.1",
-    "licensee": "12.0.2",
+    "licensee": "13.0.0",
     "markdown-it": "15.0.3",
     "markdownlint-cli": "0.50.1",
     "prettier": "3.9.9",
