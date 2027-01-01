@@ -5,4 +5,4 @@
 !workflows/
 !.gitignore
 !actionlint.yaml
-!dependabot.yaml
+!renovate.json

@@ -1,4 +1,14 @@
 {
+  "GHSA-ph72-6qx5-m2gq": {
+    "active": true,
+    "expiry": "2027-06-01",
+    "notes": "Tracked in https://github.com/jslicense/licensee.js/pull/112"
+  },
+  "GHSA-w4g8-mp59-hhc3": {
+    "active": true,
+    "expiry": "2027-06-01",
+    "notes": "Tracked in https://github.com/jslicense/licensee.js/pull/112"
+  },
   "GHSA-238p-pmpm-9mq7": {
     "active": true,
     "expiry": "2027-06-01",

@@ -17,7 +17,6 @@
     ]
   },
   "packages": {
-    "depreman": "^0.4.0",
-    "union": "0.5.0"
+    "depreman": "^0.4.0"
   }
 }
